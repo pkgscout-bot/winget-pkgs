@@ -1,0 +1,30 @@
+# Created with pkgscout v0.1.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: altamkhan.Otterly
+PackageVersion: 0.10.0
+PackageLocale: en-US
+Publisher: altamkhan
+PublisherUrl: https://github.com/ajkdrag
+PublisherSupportUrl: https://github.com/ajkdrag/otterly/issues
+PackageName: Otterly
+PackageUrl: https://ajkdrag.github.io/otterly/
+License: MIT
+LicenseUrl: https://github.com/ajkdrag/otterly/blob/main/LICENSE
+ShortDescription: A desktop app for Markdown notes that keeps your files in your own folder.
+Description: |-
+  Otterly opens a folder of Markdown notes on your computer. You can write with a rich editor,
+  find notes with full-text search, and connect them with wiki links and backlinks.
+Tags:
+- markdown
+- note-taking
+- notes
+- wiki-links
+ReleaseNotes: |-
+  Scripts and other non-Markdown files now use the full editor pane in vaults and standalone windows. Long lines scroll horizontally, and line numbers stay visible as you scroll. Markdown keeps its centered layout and wrapping in both rich and source views.
+  - In Settings → Layout, choose Full width or Centered for other text files. Turn on Word Wrap to wrap long lines without changing the file.
+  - In Settings → Theme → Layout, adjust horizontal and vertical padding separately for Markdown and other text files. Themes can also override the layout choice.
+  Reopen an existing standalone window to pick up settings changed in another window.
+ReleaseNotesUrl: https://github.com/ajkdrag/otterly/releases/tag/v0.10.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

@@ -1,0 +1,22 @@
+# Created with pkgscout v0.1.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: altamkhan.Otterly
+PackageVersion: 0.10.0
+InstallerLocale: en-US
+InstallerType: nullsoft
+Scope: user
+ProductCode: Otterly
+ReleaseDate: 2026-12-25
+AppsAndFeaturesEntries:
+- Publisher: Otterly
+  DisplayVersion: 0.10.0
+  ProductCode: Otterly
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Otterly'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ajkdrag/otterly/releases/download/v0.10.0/Otterly_0.10.0_x64-setup.exe
+  InstallerSha256: 8A3D5568E41EBBE32F5AE8B9F977439591F3F863C0F14F55616DA9FEFCEFBE62
+ManifestType: installer
+ManifestVersion: 1.28.0
